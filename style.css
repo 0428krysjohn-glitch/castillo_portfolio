@@ -1,0 +1,123 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+header {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+header .profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-bottom: 1rem;
+}
+header h1 {
+  font-size: 2rem;
+}
+header h2 {
+  font-size: 1.2rem;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+}
+header nav ul {
+  list-style: none;
+  margin-top: 1rem;
+}
+header nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: #f0c330;
+  font-weight: bold;
+}
+header nav ul li a:hover {
+  text-decoration: underline;
+}
+
+#darkModeBtn {
+  margin-top: 1rem;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #f0c330;
+  cursor: pointer;
+  font-weight: bold;
+}
+#darkModeBtn:hover {
+  background: #e0b020;
+}
+
+/* Sections */
+.section {
+  padding: 2rem 1rem;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Projects */
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+.project {
+  background: #f4f4f4;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+.project h3 {
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+/* Contact */
+#contact a {
+  color: #0077cc;
+  text-decoration: none;
+}
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #111;
+  color: #ddd;
+}
+body.dark header {
+  background: #000;
+}
+body.dark footer {
+  background: #000;
+}
+body.dark .project {
+  background: #222;
+  color: #eee;
+}
